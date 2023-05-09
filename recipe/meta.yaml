@@ -1,5 +1,5 @@
 {% set name = "PyGithub" %}
-{% set version = "1.58.0" %}
+{% set version = "1.58.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: e325f5ca2c111d19dea2796c8f1e7ae11da77287007736582196341390d31d35
+  sha256: 1e6b1b7afe31f75151fb81f7ab6b984a7188a852bdb123dbb9ae90023c3ce60f
 
 build:
   noarch: python
